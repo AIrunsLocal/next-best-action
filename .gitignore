@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Model weights (download separately via huggingface-cli — see README)
+model/
+*.onnx
+*.onnx.data
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Gradio cache
+flagged/
+.gradio/
+
+# Local artifacts
+_test_*.py
+*.log
